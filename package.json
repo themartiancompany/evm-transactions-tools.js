@@ -29,6 +29,10 @@
     "themartiancompany",
     "dogeos",
     "ethereum",
+    "transactions",
+    "evm",
+    "evm-transactions",
+    "ethereum-transactions",
     "evmfs",
     "libevm",
     "evm-toolchain"
