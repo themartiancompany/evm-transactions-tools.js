@@ -1,6 +1,6 @@
 { "name": "evm-transactions-tools",
   "version":
-    "0.1.100000000000001",
+    "0.1.1000000000000001",
   "description":
     "Programs and libraries to interact with Ethereum Virtual Machine (EVM) networks transactions in native computer applications, in particular those written using the LibEVM library and using the EVM Contracts Tools.",
   "funding": {
@@ -57,7 +57,7 @@
   },
   "devDependencies": {
     "crash-js-webpack":
-      "^0.0.93",
+      "^0.0.102",
     "brace-expansion":
       "^5.0.9",
     "eslint":
@@ -69,17 +69,19 @@
     "@eslint/js":
       "^10.0.1",
     "safely-serve":
-      "^0.0.26",
+      "^0.0.27",
     "webpack":
-      "^5.109.2",
+      "^5.113.0",
     "webpack-cli":
       "^7.2.2"
   },
   "dependencies": {
     "libcrash-js":
-      "npm:crash-js@^1000000000000031.1000000000000001.1000000000000001",
+      "npm:crash-js@^1000000000000041.1000000000000001.1000000000000001",
     "evm-wallet":
-      "npm:evm-wallet.js@^0.0.108",
+      "npm:evm-wallet.js@^0.0.111",
+    "ws":
+      "^8.23.1",
     "yargs":
       "18.0.0"
   },
@@ -87,7 +89,9 @@
     "evm-transactions-tools":
       "./evm-transactions-tools",
     "evm-wallet":
-      "npm:evm-wallet.js@^0.0.108"
+      "npm:evm-wallet.js@^0.0.111",
+    "ws":
+      "^8.23.1"
   },
   "type":
     "module",
